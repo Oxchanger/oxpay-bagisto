@@ -1,0 +1,36 @@
+{
+    "name": "oxlabs/oxpay-bagisto",
+    "description": "OxPay Crypto Payment Gateway for Bagisto 2.x (USDT, USDC, TON, SOL, BTC - Non-Custodial or Custodial)",
+    "type": "library",
+    "version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://oxwallet.app/oxpay",
+    "authors": [
+        {
+            "name": "OxWallet / OxLabs",
+            "homepage": "https://oxwallet.app"
+        }
+    ],
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "illuminate/support": "^10.0 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "OxLabs\\OxPayBagisto\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "OxLabs\\OxPayBagisto\\Providers\\OxPayServiceProvider"
+            ]
+        }
+    },
+    "support": {
+        "source": "https://github.com/Oxchanger/oxpay-bagisto",
+        "issues": "https://github.com/Oxchanger/oxpay-bagisto/issues"
+    }
+}
